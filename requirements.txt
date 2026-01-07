@@ -1,0 +1,4 @@
+openwakeword==0.5.1
+onnxruntime
+pyaudio
+numpy<2
